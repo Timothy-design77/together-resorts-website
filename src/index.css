@@ -640,6 +640,33 @@ img {
     font-size: 3rem;
   }
 
+  .booking-widget {
+    grid-template-columns: 1fr;
+    gap: var(--spacing-sm);
+    width: 100%;
+    padding: var(--spacing-sm);
+  }
+
+  .booking-field {
+    border-right: none;
+    padding: var(--spacing-xs) 0;
+    border-bottom: 1px solid rgba(0, 0, 0, 0.08);
+  }
+
+  .booking-field:last-of-type {
+    border-bottom: none;
+  }
+
+  .booking-widget .btn {
+    width: 100%;
+    padding: 1rem;
+  }
+
+  .booking-widget-wrapper {
+    bottom: 4%;
+    width: 92%;
+  }
+
   .categories-grid {
     grid-template-columns: 1fr;
   }
