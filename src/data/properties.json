@@ -1,0 +1,108 @@
+[
+  {
+    "id": "1207-s-ocean-b",
+    "slug": "1207-s-ocean-b",
+    "title": "1207 S Ocean B",
+    "destination": "myrtle-beach",
+    "location": "Myrtle Beach, SC",
+    "tagline": "Oceanfront estate with panoramic views for up to 36 guests",
+    "description": "Perched directly on the sand of Myrtle Beach, this nine-bedroom oceanfront estate delivers unobstructed sunrise views from every floor. A commercial-grade kitchen, private heated pool, and expansive wraparound decks make it the ideal home base for corporate retreats, family reunions, or team getaways.",
+    "beds": 9,
+    "baths": 9,
+    "sleeps": 36,
+    "sqft": 5500,
+    "priceFrom": 1200,
+    "featured": true,
+    "tags": ["beachfront", "pet-friendly", "pool", "ocean-view"],
+    "amenities": ["Commercial Kitchen", "Private Heated Pool", "Elevator", "Game Room", "Hot Tub", "Wraparound Decks", "Outdoor Grill", "High-Speed WiFi"],
+    "images": {
+      "hero": "https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?q=80&w=2070&auto=format&fit=crop",
+      "gallery": [
+        "https://images.unsplash.com/photo-1613490493576-7fde63acd811?q=80&w=2070&auto=format&fit=crop",
+        "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?q=80&w=2070&auto=format&fit=crop",
+        "https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?q=80&w=2070&auto=format&fit=crop",
+        "https://images.unsplash.com/photo-1590490360182-c33d57733427?q=80&w=2070&auto=format&fit=crop"
+      ]
+    }
+  },
+  {
+    "id": "302-21st-b",
+    "slug": "302-21st-b",
+    "title": "302 21st B",
+    "destination": "myrtle-beach",
+    "location": "Myrtle Beach, SC",
+    "tagline": "The grand estate — 20 bedrooms steps from the shore",
+    "description": "Our largest Myrtle Beach property, this twenty-bedroom mansion was purpose-built for groups of up to 40. With commercial laundry facilities, a chef-ready kitchen that seats 30, and a private pool with swim-up bar, it sets the standard for large-group luxury on the Grand Strand.",
+    "beds": 20,
+    "baths": 19,
+    "sleeps": 40,
+    "sqft": 8200,
+    "priceFrom": 2100,
+    "featured": true,
+    "tags": ["beachfront", "pool", "ocean-view", "wheelchair-accessible"],
+    "amenities": ["Commercial Kitchen", "Commercial Laundry", "Private Pool", "Swim-Up Bar", "Elevator", "Home Theater", "Fitness Room", "Outdoor Grill"],
+    "images": {
+      "hero": "https://images.unsplash.com/photo-1512917774080-9991f1c4c750?q=80&w=2070&auto=format&fit=crop",
+      "gallery": [
+        "https://images.unsplash.com/photo-1616594039964-ae9021a400a0?q=80&w=2070&auto=format&fit=crop",
+        "https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?q=80&w=2070&auto=format&fit=crop",
+        "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?q=80&w=2070&auto=format&fit=crop",
+        "https://images.unsplash.com/photo-1564013799919-ab600027ffc6?q=80&w=2070&auto=format&fit=crop",
+        "https://images.unsplash.com/photo-1590490360182-c33d57733427?q=80&w=2070&auto=format&fit=crop"
+      ]
+    }
+  },
+  {
+    "id": "1209-s-ocean",
+    "slug": "1209-s-ocean",
+    "title": "1209 S Ocean",
+    "destination": "myrtle-beach",
+    "location": "Myrtle Beach, SC",
+    "tagline": "Seventeen suites of beachfront luxury for every occasion",
+    "description": "With seventeen en-suite bedrooms spread across four stories, this oceanfront property comfortably hosts 42 guests without compromise. Floor-to-ceiling windows frame the Atlantic, while the rooftop terrace, private pool, and professional-grade kitchen create the perfect venue for celebrations and corporate gatherings alike.",
+    "beds": 17,
+    "baths": 17,
+    "sleeps": 42,
+    "sqft": 7800,
+    "priceFrom": 1800,
+    "featured": true,
+    "tags": ["beachfront", "ocean-view", "pool", "pet-friendly"],
+    "amenities": ["Commercial Kitchen", "Private Pool", "Rooftop Terrace", "Elevator", "Game Room", "Hot Tub", "Fire Pit", "High-Speed WiFi"],
+    "images": {
+      "hero": "https://images.unsplash.com/photo-1600607687920-4e2a09be15c7?q=80&w=2070&auto=format&fit=crop",
+      "gallery": [
+        "https://images.unsplash.com/photo-1613490493576-7fde63acd811?q=80&w=2070&auto=format&fit=crop",
+        "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?q=80&w=2070&auto=format&fit=crop",
+        "https://images.unsplash.com/photo-1499793983690-e29da59ef1c2?q=80&w=2070&auto=format&fit=crop",
+        "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?q=80&w=2070&auto=format&fit=crop"
+      ]
+    }
+  },
+  {
+    "id": "1207-s-ocean-a",
+    "slug": "1207-s-ocean-a",
+    "title": "1207 S Ocean A",
+    "destination": "myrtle-beach",
+    "location": "Myrtle Beach, SC",
+    "tagline": "Intimate oceanfront retreat for groups up to 34",
+    "description": "The sister property to 1207 S Ocean B, this twelve-bedroom estate offers a slightly more intimate group experience while maintaining every luxury amenity. A private courtyard, heated pool, and direct beach access make it a favorite for wedding parties and sports teams seeking beachfront comfort.",
+    "beds": 12,
+    "baths": 12,
+    "sleeps": 34,
+    "sqft": 6100,
+    "priceFrom": 1400,
+    "featured": true,
+    "tags": ["beachfront", "pet-friendly", "pool", "courtyard"],
+    "amenities": ["Commercial Kitchen", "Private Heated Pool", "Private Courtyard", "Game Room", "Hot Tub", "Outdoor Grill", "High-Speed WiFi", "Bunk Rooms"],
+    "images": {
+      "hero": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?q=80&w=2070&auto=format&fit=crop",
+      "gallery": [
+        "https://images.unsplash.com/photo-1616594039964-ae9021a400a0?q=80&w=2070&auto=format&fit=crop",
+        "https://images.unsplash.com/photo-1564013799919-ab600027ffc6?q=80&w=2070&auto=format&fit=crop",
+        "https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?q=80&w=2070&auto=format&fit=crop",
+        "https://images.unsplash.com/photo-1590490360182-c33d57733427?q=80&w=2070&auto=format&fit=crop",
+        "https://images.unsplash.com/photo-1499793983690-e29da59ef1c2?q=80&w=2070&auto=format&fit=crop"
+      ]
+    }
+  }
+]

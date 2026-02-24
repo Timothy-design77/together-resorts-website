@@ -1,0 +1,26 @@
+[
+  {
+    "slug": "myrtle-beach",
+    "name": "Myrtle Beach, SC",
+    "tagline": "Where the ocean meets luxury at scale",
+    "description": "The crown jewel of the Grand Strand, Myrtle Beach offers miles of pristine coastline and warm Southern hospitality. Our beachfront estates sit directly on the sand, giving your entire group unobstructed ocean access and sunrise views from every floor.",
+    "heroImage": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?q=80&w=2070&auto=format&fit=crop",
+    "comingSoon": false
+  },
+  {
+    "slug": "oregon-coast",
+    "name": "Oregon Coast, OR",
+    "tagline": "Rugged beauty meets refined comfort",
+    "description": "Dramatic sea cliffs, old-growth forests, and endless beaches define the Oregon Coast. Our Pacific Northwest properties offer a completely different group travel experience — cooler air, cozy fireplaces, and breathtaking natural scenery.",
+    "heroImage": "https://images.unsplash.com/photo-1507699622108-4be3abd695ad?q=80&w=2070&auto=format&fit=crop",
+    "comingSoon": false
+  },
+  {
+    "slug": "florida",
+    "name": "Florida",
+    "tagline": "Sun-drenched luxury, coming soon",
+    "description": "We're bringing the Together Resorts experience to the Sunshine State. Sign up to be the first to know when our Florida properties become available.",
+    "heroImage": "https://images.unsplash.com/photo-1605723517503-3cadb5818a0c?q=80&w=2070&auto=format&fit=crop",
+    "comingSoon": true
+  }
+]
